@@ -52,7 +52,7 @@ show_menu() {
 
     case "$choice" in
         Auto)
-            $ECTL autofanctrl on 2>/dev/null
+            $ECTL autofanctrl 0 2>/dev/null
             echo "auto" > "$FAN_STATE_FILE"
             ;;
         *)
