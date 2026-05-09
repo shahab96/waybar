@@ -92,6 +92,14 @@ tooltip {
   color: #a55555;
 }
 
+#custom-fan.auto {
+  color: @foreground;
+}
+
+#custom-fan:not(.auto) {
+  color: #a5a555;
+}
+
 #custom-voxtype {
   min-width: 12px;
   margin: 0 0 0 7.5px;

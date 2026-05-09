@@ -108,10 +108,12 @@
     }
   },
   "custom/fan": {
-    "exec": "cat /sys/class/hwmon/hwmon8/fan1_input",
+    "exec": "/home/shahab/.config/waybar/scripts/fan-control.sh status",
+    "on-click": "waybar-fan-control menu",
     "interval": 5,
-    "format": "󰈐 {} RPM",
-    "tooltip-format": "Fan speed: {} RPM"
+    "return-type": "json",
+    "format": "{}",
+    "tooltip": true
   },
   "bluetooth": {
     "format": "",
