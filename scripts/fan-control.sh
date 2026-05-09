@@ -35,16 +35,16 @@ output_status() {
 show_menu() {
     local current_mode=$(get_current_mode)
     local options=("Auto" "0" "25" "50" "75" "100")
-    local selected="Auto"
+    local selected_idx=0
 
-    for opt in "${options[@]}"; do
-        if [[ "$opt" == "$current_mode" ]]; then
-            selected="$opt"
+    for i in "${!options[@]}"; do
+        if [[ "${options[$i]}" == "$current_mode" ]]; then
+            selected_idx=$i
             break
         fi
     done
 
-    local choice=$(printf "%s\n" "${options[@]}" | /usr/bin/walker --dmenu --placeholder "Fan Speed" --current "$selected" 2>/dev/null)
+    local choice=$(printf "%s\n" "${options[@]}" | /usr/bin/walker --dmenu --placeholder "Fan Speed" --current "$selected_idx" 2>/dev/null)
 
     if [[ -z "$choice" ]]; then
         return
