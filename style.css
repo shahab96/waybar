@@ -75,7 +75,8 @@ tooltip {
 
 #custom-screenrecording-indicator,
 #custom-idle-indicator,
-#custom-notification-silencing-indicator {
+#custom-notification-silencing-indicator,
+#custom-net-traffic {
   min-width: 12px;
   margin-left: 5px;
   margin-right: 0;

@@ -5,7 +5,7 @@
   "spacing": 0,
   "height": 26,
   "modules-left": ["custom/omarchy", "hyprland/workspaces"],
-  "modules-center": ["clock", "custom/weather", "custom/update", "custom/voxtype", "custom/screenrecording-indicator", "custom/idle-indicator", "custom/notification-silencing-indicator"],
+  "modules-center": ["custom/net-traffic", "clock", "custom/weather", "custom/update", "custom/voxtype", "custom/screenrecording-indicator", "custom/idle-indicator", "custom/notification-silencing-indicator"],
   "modules-right": [
     "group/tray-expander",
     "custom/fan",
@@ -67,6 +67,12 @@
     "interval": 5,
     "format": "{temperatureC}°C ",
     "tooltip-format": "CPU: {temperatureC}°C"
+  },
+  "custom/net-traffic": {
+    "exec": "/home/shahab/.config/waybar/scripts/net-traffic.sh",
+    "interval": 2,
+    "return-type": "json",
+    "format": "{}"
   },
   "clock": {
     "format": "{:L%A %H:%M}",
